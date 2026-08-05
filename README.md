@@ -31,9 +31,12 @@ The Smart Agro-Decision Support System is an intelligent platform designed to re
 <!--Embed the Output picture at respective places as shown below as shown below-->
 #### Output1 - Accuracy
 
-<img width="462" height="155" alt="image" src="https://github.com/user-attachments/assets/ccd2afd3-9a1b-4b4a-91c6-33155bb66141" />
 
-<img width="675" height="462" alt="image" src="https://github.com/user-attachments/assets/30e40908-4f6c-48cf-922e-3de8ee46b2a4" />
+<img width="1351" height="638" alt="check" src="https://github.com/user-attachments/assets/13002b90-e65b-4b64-be21-4a74e3b7297d" />
+<img width="1360" height="636" alt="content" src="https://github.com/user-attachments/assets/67e75662-90d1-4da6-9c1e-acb650cb60fd" />
+
+
+
 
 
 Detection Accuracy: 98.6%
